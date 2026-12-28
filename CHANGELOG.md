@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.9.0](https://github.com/octoant/twain.nvim/compare/v0.8.0...v0.9.0) (2026-12-28)
+
+
+### Features
+
+* add :checkhealth twain ([6f78284](https://github.com/octoant/twain.nvim/commit/6f78284f0721839b7f9e624d2eecd4a98fcb7c1137c9e7f7a17e96d4a8cd5c9c))
+* add rules and handlers of your own ([b7aecd3](https://github.com/octoant/twain.nvim/commit/b7aecd3e1d310d027de797d0e6e164939216f06e9e1aae921dd0ad04814dc31b))
+* apply embedded languages at the cursor ([6d19097](https://github.com/octoant/twain.nvim/commit/6d19097831bfec5c344a7018e69f9e71412f339479b02759bdcc33069710debf))
+* blocks and fences typed at once ([e86e65f](https://github.com/octoant/twain.nvim/commit/e86e65f9eeebfaf00ed3129d30a31e7898f8866148f0477361e9bd5f6b9821f7))
+* close and split markup tags ([479b7d6](https://github.com/octoant/twain.nvim/commit/479b7d6267533c59d06407cfbb3a32e924fd65610f29a5cea17a973a9e62da82))
+* open triple-quoted strings ([ad6f6f1](https://github.com/octoant/twain.nvim/commit/ad6f6f1530f280e8cba3c835a3347c83e4f48d7002d637b1825118759087f8ab))
+* pair brackets and quotes on the command line ([8019011](https://github.com/octoant/twain.nvim/commit/8019011b5ef461af3ada47e8e310f83bb088815c5c20879551f1414db637575e))
+* split strings, end blocks and close doc comments on &lt;CR&gt; ([0fd0515](https://github.com/octoant/twain.nvim/commit/0fd05151101aec5b3f99009100d0d879e83368ac118df7ea51d71163707ba864))
+* wrap the next expression ([e29c16a](https://github.com/octoant/twain.nvim/commit/e29c16a1fa414b0cb54418146ccee5da5af700f85729d2ec59c0889ab28a7257))
+
 ## [0.8.0](https://github.com/octoant/twain.nvim/compare/v0.7.0...v0.8.0) (2026-12-27)
 
 
